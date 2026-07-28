@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Catalogo Digital</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="images/icon.webp">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="TechStore Logo" class="logo-image">
+            </div>
+            <nav class="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#catalogo">Catálogo</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content" id="inicio">
+        <section class="hero">
+            <h2>Catalogo digital de Productos Tecnologicos</h2>
+            <p>Bienvenido a TechStore, Explora nuestro inventario actualizado de computadores, perifericos, componentes
+                y mas</p>
+        </section>
+
+        <section class="catalog-section" id="catalogo">
+            <div class="catalog-header">
+                <h3>Nuestros Productos</h3>
+                <p class ="counter">Productos Mostrados: <span id="total-productos">0 </span> de 50</p>
+            </div>
+
+            <div class ="filters-container">
+                <input type="text" id="search-input" placeholder="Buscar por nombre o marca ...">
+
+                <select id="select-categoria">
+                    <option value="todas">Todas las categorias</option>
+                    <option value="Laptops">Laptops</option>
+                    <option value="Smartphones">Smartphones</option>
+                    <option value="Tablets">Tablets</option>
+                    <option value="Monitores">Monitores</option>
+                    <option value="Perifericos">Perifericos</option>
+                    <option value="Almacenamiento">Almacenamiento</option>
+                    <option value="Redes">Redes</option>
+                    <option value="Audio">Audio</option>
+                    <option value="Componentes">Componentes</option>
+                    <option value="Wearables">Wearables</option>
+                </select>
+            </div>
+            
+            <div id="contenedor-productos" class ="cards-grid"></div>
+        </section>
+    </main>
+    
+    <footer class="footer">
+        <p>Desarrollado por: <strong>Jacobo Soto Rojas</strong></p>
+        <p>&copy; 2026 TechStore. Todos los derechos reservados.</p>
+    </footer>
+    
+    <script src="data/productos.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
